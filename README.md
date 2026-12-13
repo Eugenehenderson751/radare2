@@ -123,3 +123,4 @@ Yes. Plugins can be written in C and built against the radare2 headers, and scri
 Radare2 is distributed under the LGPLv3 by the radare2 project. Windows is a trademark of Microsoft Corporation. Other product names mentioned belong to their respective owners.
 
 <!-- m:8470ec98eb -->
+
